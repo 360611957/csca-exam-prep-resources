@@ -5,12 +5,12 @@
 
 ---
 
-## Upcoming CSCA Sitting & Registration Window (Checked Nov 22, 2026)
+## Upcoming CSCA Sitting & Registration Window (Checked Nov 27, 2026)
 
 | Sitting | Official Status (`csca.cn/home`) | Official Registration Window | Day 1 Subjects (`UTC+8`) | Day 2 Subjects (`UTC+8`) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Nov 14–15, 2026** | Exam ended (`考试已结束`) | Closed Oct 21, 2026 | Prof. Chinese (14:00–15:30), Math (17:00–18:00) | Physics (14:00–15:00), Chemistry (16:30–17:30) |
-| **Dec 19–20, 2026** | **Next upcoming sitting** (booking not yet open on Nov 22) | **Nov 25, 2026 (15:00) – Dec 2, 2026 (23:59) UTC+8** | Prof. Chinese (08:00–09:30), Math (11:00–12:00) | Physics (08:00–09:00), Chemistry (10:30–11:30) |
+| **Dec 19–20, 2026** | **Registration OPEN NOW** (`2026年12月CSCA考试报名现已开放`) | **Nov 25, 2026 (15:00) – Dec 2, 2026 (23:59) UTC+8** | Prof. Chinese (08:00–09:30), Math (11:00–12:00) | Physics (08:00–09:00), Chemistry (10:30–11:30) |
 | Jan 23–24, 2027 | Announced sitting | Registration dates TBA | TBA on admission ticket | TBA on admission ticket |
 | Mar 13–14, 2027 | Announced sitting | Registration dates TBA | TBA on admission ticket | TBA on admission ticket |
 | Apr 24–25, 2027 | Announced sitting | Registration dates TBA | TBA on admission ticket | TBA on admission ticket |
