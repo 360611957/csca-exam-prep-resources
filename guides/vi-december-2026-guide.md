@@ -9,4 +9,5 @@
   - Theo giờ Bắc Kinh (`UTC+8`): **15:00 ngày 25/11 – 23:59 ngày 02/12/2026**.
   - Theo giờ Việt Nam (`UTC+7`): **14:00 ngày 25/11 – 22:59 ngày 02/12/2026**.
 - **Lệ phí**: `450 CNY` (1 môn) · `700 CNY` (từ 2 môn trở lên); kết quả có hiệu lực **2 năm**.
-- **Đề toán mở miễn phí (48 câu)**: [aicsca.com/en/learn/past-papers](https://aicsca.com/en/learn/past-papers).
+- **Đề toán mở miễn phí (48 câu, không cần đăng nhập)**: [aicsca.com/vi/learn/past-papers](https://aicsca.com/vi/learn/past-papers) ([English](https://aicsca.com/en/learn/past-papers)).
+- **Danh sách ôn nước rút 7 ngày cuối cho kỳ 19–20/12**: [`final-7-day-sprint-checklist.md`](./final-7-day-sprint-checklist.md) (giờ thi sáng theo `UTC+7`: Trung văn `07:00–08:30`, Toán `10:00–11:00`, Lý `07:00–08:00`, Hóa `09:30–10:30`).

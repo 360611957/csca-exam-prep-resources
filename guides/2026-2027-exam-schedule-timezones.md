@@ -31,7 +31,7 @@ Note that December exam start times shift to **morning sessions** compared to th
   - **Physics**: `08:00–09:00` Beijing (`UTC+8`)
   - **Chemistry**: `10:30–11:30` Beijing (`UTC+8`)
 
-*Always double-check the final clock and remote/proctor login check-in window printed on your official admission ticket.*
+*Always double-check the final clock and remote/proctor login check-in window printed on your official admission ticket.* See [`final-7-day-sprint-checklist.md`](./final-7-day-sprint-checklist.md) for local morning timezone conversions (`UTC+7`, `UTC+6:30`, `UTC+5`, `UTC+3`) for the Dec 19–20 sprint.
 
 ---
 

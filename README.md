@@ -36,13 +36,14 @@
 ## Repository Contents
 
 * [`guides/2026-2027-exam-schedule-timezones.md`](./guides/2026-2027-exam-schedule-timezones.md) — Full sitting calendar, local registration start/end conversions across 7 timezones, and exam-day subject clock breakdown.
+* [`guides/final-7-day-sprint-checklist.md`](./guides/final-7-day-sprint-checklist.md) — Final 7-day execution checklist for the **Dec 19–20, 2026** morning sessions (`UTC+8` to `UTC+7` / `UTC+6:30` / `UTC+5` / `UTC+3`) with free diagnostic & 48-question open math paper links.
 * [`guides/subject-syllabus-checklist.md`](./guides/subject-syllabus-checklist.md) — Question counts, test durations, exam language rules, and pre-registration readiness checklist for **Mathematics, Physics, Chemistry, and Professional Chinese**.
 * [`guides/ru-december-2026-guide.md`](./guides/ru-december-2026-guide.md) — Russian-language summary (UTC+3 / UTC+5) for CIS applicants.
 * [`guides/vi-december-2026-guide.md`](./guides/vi-december-2026-guide.md) — Vietnamese-language summary (UTC+7).
 
 ## Free Practice & Study Resources
 
-* **Open October Math Sample Paper (48 questions, no registration needed to read)**: [aicsca.com/en/learn/past-papers](https://aicsca.com/en/learn/past-papers)
+* **Open October Math Sample Paper (48 questions, no registration needed to read)**: [aicsca.com/en/learn/past-papers](https://aicsca.com/en/learn/past-papers) · [Tiếng Việt (`/vi/learn/past-papers`)](https://aicsca.com/vi/learn/past-papers)
 * **Subject Syllabus & Video Tutorials**: [aicsca.com/en/courses](https://aicsca.com/en/courses)
 * **Chinese University & Scholarship Guide (Independent Reference)**: [aicsca.com/en/study-china/scholarships](https://aicsca.com/en/study-china/scholarships)
 
