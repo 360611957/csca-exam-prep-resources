@@ -1,6 +1,6 @@
 # CSCA Final 7-Day Pre-Exam Sprint Checklist (December 19–20, 2026 Sitting)
 
-> **Verified exam dates**: December 19–20, 2026 (`csca.cn`, registration closed Dec 2; next announced sitting: January 23–24, 2027).  
+> **Status (`2026-12-20`)**: The **December 19–20, 2026** sitting has **concluded** (scores released within 10 working days per official policy). Keep this checklist as a reusable final-week reference for the **next announced sitting: January 23–24, 2027** (check `csca.cn` for registration dates and exact exam-day clock printed on your admission ticket).  
 > **Official portal**: [csca.cn/home](https://csca.cn/home) · **Interactive exam guide & mock tools**: [aicsca.com/en/exam-intro](https://aicsca.com/en/exam-intro)
 
 ---
@@ -45,3 +45,4 @@ December CSCA sessions run in the **morning (`UTC+8`)**, unlike November's after
 ---
 
 *Independent study reference. Always confirm admission-ticket login windows and proctoring instructions on [csca.cn/home](https://csca.cn/home).*
+

@@ -1,6 +1,6 @@
 # CSCA 2026–2027 Exam Schedule & Local Timezone Conversion Guide
 
-> Checked against `csca.cn` on **December 3, 2026** (December sitting registration is now **CLOSED**; registered candidates enter the Dec 19–20 sprint, and the next announced sitting is **January 23–24, 2027**, registration not yet open).  
+> Updated **December 20, 2026**: Both the November 14–15 and **December 19–20, 2026** sittings have **concluded** (scores released within 10 working days per official policy). Next announced sitting: **January 23–24, 2027** (check `csca.cn` for live registration dates — none invented here).  
 > Interactive bilingual schedule & live updates: [aicsca.com/en/exam-intro](https://aicsca.com/en/exam-intro)
 
 ---
