@@ -1,20 +1,20 @@
-# CSCA Final 7-Day Pre-Exam Sprint Checklist (December 19–20, 2026 Sitting)
+# CSCA Final 7-Day Pre-Exam Sprint Checklist (January 23–24, 2027 Sitting)
 
-> **Status (`2026-12-20`)**: The **December 19–20, 2026** sitting has **concluded** (scores released within 10 working days per official policy). Keep this checklist as a reusable final-week reference for the **next announced sitting: January 23–24, 2027** (check `csca.cn` for registration dates and exact exam-day clock printed on your admission ticket).  
+> **Status (`2026-12-23`)**: Official registration for **January 23–24, 2027** opens **`2026-12-30 15:00 – 2027-01-06 23:59` (`UTC+8`)** on `csca.cn` (Dec 19–20 sitting has concluded; scores within 10 working days). Always confirm final login windows on your admission ticket.  
 > **Official portal**: [csca.cn/home](https://csca.cn/home) · **Interactive exam guide & mock tools**: [aicsca.com/en/exam-intro](https://aicsca.com/en/exam-intro)
 
 ---
 
-## 1. Exact Exam-Day Clock Check (Morning Sessions, `UTC+8` → Local Time)
+## 1. Exact Exam-Day Clock Check (Afternoon Sessions, `UTC+8` → Local Time)
 
-December CSCA sessions run in the **morning (`UTC+8`)**, unlike November's afternoon schedule:
+January 23–24, 2027 CSCA sessions return to the **afternoon (`UTC+8`)**, making timing much easier across CIS and Southeast Asia:
 
 | Day & Subject | Beijing (`UTC+8`) | Vietnam / Thailand / Indonesia WIB (`UTC+7`) | Myanmar (`UTC+6:30`) | Kazakhstan / Uzbekistan (`UTC+5`) | Moscow / MSK (`UTC+3`) | Format |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Sat, Dec 19 · Professional Chinese** | `08:00–09:30` | `07:00–08:30` | `06:30–08:00` | `05:00–06:30` | `03:00–04:30` | 90 min · 80 MCQs |
-| **Sat, Dec 19 · Mathematics** | `11:00–12:00` | `10:00–11:00` | `09:30–10:30` | `08:00–09:00` | `06:00–07:00` | 60 min · 48 MCQs |
-| **Sun, Dec 20 · Physics** | `08:00–09:00` | `07:00–08:00` | `06:30–07:30` | `05:00–06:00` | `03:00–04:00` | 60 min · 48 MCQs |
-| **Sun, Dec 20 · Chemistry** | `10:30–11:30` | `09:30–10:30` | `09:00–10:00` | `07:30–08:30` | `05:30–06:30` | 60 min · 48 MCQs |
+| **Sat, Jan 23 · Professional Chinese** | `14:00–15:30` | `13:00–14:30` | `12:30–14:00` | `11:00–12:30` | `09:00–10:30` | 90 min · 80 MCQs |
+| **Sat, Jan 23 · Mathematics** | `17:00–18:00` | `16:00–17:00` | `15:30–16:30` | `14:00–15:00` | `12:00–13:00` | 60 min · 48 MCQs |
+| **Sun, Jan 24 · Physics** | `14:00–15:00` | `13:00–14:00` | `12:30–13:30` | `11:00–12:00` | `09:00–10:00` | 60 min · 48 MCQs |
+| **Sun, Jan 24 · Chemistry** | `16:30–17:30` | `15:30–16:30` | `15:00–16:00` | `13:30–14:30` | `11:30–12:30` | 60 min · 48 MCQs |
 
 ---
 
